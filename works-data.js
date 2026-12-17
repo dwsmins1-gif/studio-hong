@@ -66,6 +66,10 @@ window.STUDIO_HONG_WORKS = [
     desc: '흥부네 강아지를 중심으로 한 AI 영상',
     youtubeId: 'Zvgg_og0M_E', thumb: '', featured: false },
 
+  {"title":"나는 다시 기도합니다","genre":"faith","year":"","runtime":"","desc":"2026 CTS 국제 AI 단편영화 제작지원사업 출품작","youtubeId":"PGTS-bL3D-8","thumb":"","featured":false},
+
+  {"title":"나는 다시 기도합니다 — 김경민","genre":"faith","year":"","runtime":"","desc":"성경 길동무 채널의 「나는 다시 기도합니다_김경민」","youtubeId":"p3XH3MoJ_bo","thumb":"","featured":false},
+
   { title: '소돔과 고모라 — 뒤를 돌아보지 말라', genre: 'faith', year: '', runtime: '',
     desc: '쉬운 성경이야기 시리즈. 멸망하는 소돔을 떠나며 뒤를 돌아본 롯의 아내 이야기',
     youtubeId: 'ggpkNfih2NA', thumb: 'assets/works/sodom-gomorrah.jpg', featured: false },
