@@ -37,6 +37,14 @@ window.STUDIO_HONG_WORKS = [
     desc: '역사적 배경을 바탕으로 제작한 AI 시네마틱 단편',
     youtubeId: 'tvOXhCQr_a8', thumb: '', featured: false },
 
+  { title: '이렇게 쉽게 돈을 번다고? AI 광고 영상 제작부터 수익화까지', genre: 'brand', year: '', runtime: '',
+    desc: 'Higgsfield Make Money with AI',
+    youtubeId: '6Nmop0GPwgI', thumb: '', featured: false },
+
+  { title: 'AI로 만든 4K 판타지 영화 〈겨울의 심장〉', genre: 'brand', year: '', runtime: '',
+    desc: 'Higgsfield Seedance 2.5 제작기',
+    youtubeId: 'mxAfDBb-Y7s', thumb: '', featured: false },
+
   { title: '초보자도 따라 하는 Higgsfield AI 영상 만들기 — 한국전쟁 캐릭터부터 영상까지', genre: 'brand', year: '2026', runtime: '',
     desc: 'Higgsfield 협찬 튜토리얼. 6.25 전쟁 국군 소대장 캐릭터 제작부터 캐릭터 시트, 이미지→영상 완성까지 전 과정을 순서대로 정리했습니다.',
     youtubeId: 'm1Sx2LVSqQQ', thumb: '', featured: false },
