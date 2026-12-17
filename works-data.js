@@ -4,7 +4,7 @@
    작품을 추가·수정할 때는 이 파일만 고치면 됩니다. 목록 순서대로 표시됩니다.
 
    title     : 작품 제목
-   genre     : history | sf | drama | mv | brand | faith(기독교) | health(건강백년)
+   genre     : history | sf | drama | mv | brand | faith(기독교) | health(건강백년) | shorts(쇼츠)
                여러 장르는 배열로: ['history', 'sf']
                아직 정하지 않았으면 '' (빈칸) → '장르 확인 필요'로 표시
    year      : 제작 연도 (선택)
@@ -26,6 +26,7 @@ window.STUDIO_HONG_GENRES = [
   { key: 'brand',   ko: '브랜드 영상', en: 'Brand Film' },
   { key: 'faith',   ko: '기독교',     en: 'Christian' },
   { key: 'health',  ko: '건강백년',   en: 'Health' },
+  { key: 'shorts',  ko: '쇼츠',       en: 'Shorts' },
 ];
 
 window.STUDIO_HONG_WORKS = [
