@@ -513,7 +513,7 @@
 
   document.getElementById('genreIndex').innerHTML = GENRES.filter((g) => g.key !== 'all').map((g) => {
     const n = WORKS.filter((w) => hasGenre(w, g.key)).length;
-    if (!n) return '';
+    if (!n && g.key !== 'shorts') return '';
     return `<li><a href="works.html?genre=${g.key}">${g.ko} <small>${String(n).padStart(2, '0')}</small></a></li>`;
   }).join('');
 
